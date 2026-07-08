@@ -2,6 +2,7 @@
 
 * {
     margin: 0;
+    padding: 0;
 }
 
 body {
@@ -20,43 +21,60 @@ body {
 .header > h1 {
     font-size: 100px;
     font-family: "Covered By Your Grace", cursive;
-    color: #2B1810BF;
+    color: #865234;
     text-align: center;
     padding-top: 130px;
 
 }
-.main > table {
-    padding: 0;
+
+.main {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: 15px;
+    background-image: url("../img/f8fa55b76f4b92f00f10df2e6da6c2a9.jpg");
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px
 }
 
-.main td {
-    color: #454;
-    font-weight: 500;
-    padding: 0 10px;
-    text-align: justify;
-    text-indent: 32px;
-    line-height: 1.5;
-    background-image: url("../img/ec12b61def1fd0c48c4fbc53f8659023.png");");
-    /*opacity: 0.3;*/
+.left {
+    flex: 1;
 }
 
-.main td > h2 {
-    font-size: 28px;
-    font-weight: 900;
-    background-color: rgb(188 170 164 / 90);
-    padding-bottom: 10px;
+.right {
+    flex: 1;
+}
+
+.card {
+    border: 3px solid rgb(162 104 66);
+    margin-bottom: 35px;
+    padding: 25px;
+    background-color: rgb(159 118 90);
+    border-radius: 6px;
+}
+
+h2 {
+    padding: 10px 2px;
+    background-color: #35292a;
     text-align: center;
-    text-transform: uppercase;
+    width: 100%;
+    margin: 0 auto 15px auto;
+    border-radius: 6px;
+    font-size: 24px;
+    color: #7d4a49;
 }
 
-.main td > p {
-    font-weight: 900;
+p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: justify;
 }
 
-.main td > a {
-    color: #445544;
-    font-weight: 600;
-    text-transform: uppercase;
+a {
+    color: #397939;
     text-decoration: none;
-    letter-spacing: 2px;
+    font-weight: bold;
+
 }
